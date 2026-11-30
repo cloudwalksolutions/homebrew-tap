@@ -6,25 +6,25 @@ cask "shannon-cli" do
     end
   end
 
-  version "0.0.8"
+  version "0.0.9"
 
   on_macos do
     on_arm do
-      sha256 "23c80fbc1e1fb8625cfa4cbdcb6b1225cba02d354564216d49ed08900ab2b10e"
+      sha256 "03cd1d30d77aab576b899087f042e498a20c71909958ec6b5f9461b918a8522b"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5c147da9b91d8b0b5b904720f1f1f46867c8c87f39a4aca670487b6975ec4e88"
+      sha256 "778c34fa5a9e005997e559e98602aa37a495b9a28c669e7f4fdcc570ef87382a"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "02e5ee22b7fc24c457d271c9045e8c02973bf18ba9566d0ed16c813bc9f1e528"
+      sha256 "53b86ab46fd9f6e07b062dd7942ed05b040cb1158bb36148497b667703351444"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "843465b3d8ef82ec99cd7d77a86b425c932997d4d5401e68d777629c7fe96cc0"
+      sha256 "5f28f1b86dba0526c2d62ff0056694d52e33aef10c97867708baf8dcc1bb0655"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -37,7 +37,6 @@ cask "shannon-cli" do
     skip "Auto-generated on release."
   end
   depends_on formula: [
-      "cloudflared",
       "pi-coding-agent",
     ]
 
