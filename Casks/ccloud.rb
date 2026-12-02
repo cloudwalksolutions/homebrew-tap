@@ -6,25 +6,25 @@ cask "ccloud" do
     end
   end
 
-  version "0.0.52"
+  version "0.0.53"
 
   on_macos do
     on_arm do
-      sha256 "787c01a65e49d5c53bf7a24a559654c8747834ceaca105aae361e4dce03149ac"
+      sha256 "506f826b74492f22b7a084c599ad7c02a12c0a625a68985a331ce673ccf23a46"
       url "https://github.com/cloudwalksolutions/ccloud/releases/download/v#{version}/ccloud_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "19a8f6ff327f3d63f29a45474a420cdcbe14935507c048e3e15acedefaa0566c"
+      sha256 "d262291310b5e1da9445ca19b355c1b21c5aaf486253dc4a9144211292641c39"
       url "https://github.com/cloudwalksolutions/ccloud/releases/download/v#{version}/ccloud_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "580da9faafd660dd8ff0612eccbfba77317b4b929309b4ce076c01c4987557f5"
+      sha256 "76f40cb1e217e0d5f407b9660fc83ee5d3b77fa6bb424bb5fd7e764cd0cbc561"
       url "https://github.com/cloudwalksolutions/ccloud/releases/download/v#{version}/ccloud_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b857a846c3b0726b05f0307d45d5b564aa6c19f681a77a88e6cbd885ac76101c"
+      sha256 "3014d5a74a4bc9fa323798c64ef6c62117cef17390397792b751a62a1278741c"
       url "https://github.com/cloudwalksolutions/ccloud/releases/download/v#{version}/ccloud_#{version}_linux_amd64.tar.gz"
     end
   end
