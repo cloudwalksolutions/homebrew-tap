@@ -6,25 +6,25 @@ cask "tars" do
     end
   end
 
-  version "0.1.50"
+  version "0.1.51"
 
   on_macos do
     on_arm do
-      sha256 "f35bbecc7f3e6fb238f2f780350f8755940aa90ba44f39e78d0fa660523f0417"
+      sha256 "52937cbadea10e6a6e4394df8b131094e55404ee479c80c4ab2629e7f3ea7411"
       url "https://github.com/cloudwalksolutions/machine-setup/releases/download/v#{version}/tars_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e660a41c0c7e53de7dae2d84964cae7a57bbfca8018f7f44275c441a8d1e4018"
+      sha256 "08e337884055afdb98775242edfbf03c9dad0c151340ae83e1fc01d3e4267e7a"
       url "https://github.com/cloudwalksolutions/machine-setup/releases/download/v#{version}/tars_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6190cc42e21861a1146d90a6d412d78dfa5d2f3e6e0860f0ce32061f23044db4"
+      sha256 "4480e116b6844a455cc235a353f2af3f7681920fb8e23f7f8ce8915488ad2add"
       url "https://github.com/cloudwalksolutions/machine-setup/releases/download/v#{version}/tars_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2cdc2f37b59e1e1b868a5d604a03ed35ec14c21a7ad7814d0816dd4cdcc73111"
+      sha256 "308e530d68639c5c6271e084c1e92e3a0c4e39f306d38fc030a598e4db6a1c2a"
       url "https://github.com/cloudwalksolutions/machine-setup/releases/download/v#{version}/tars_#{version}_linux_amd64.tar.gz"
     end
   end
