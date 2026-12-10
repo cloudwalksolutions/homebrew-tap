@@ -6,25 +6,25 @@ cask "shannon-cli" do
     end
   end
 
-  version "0.0.105"
+  version "0.0.106"
 
   on_macos do
     on_arm do
-      sha256 "0ad639fa2ef4493f32a2f76ed8789a0d2577021425ff266991d3342eb9072b15"
+      sha256 "31ca13c7d038a1d27676c802338499e45704029425312f153c7de5f39e893a27"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ef109986455e6c75726e2c2c1176917fc54689b86851fb61a811966a7c52fef1"
+      sha256 "89ad1961dee0d737712473dc69d90b0d7862ce4949dc1c9a399a772e42c3fffc"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "974621e42359a07a5b0c6918dc009f6e99604fe6feaf4704d7d0f09365a4111f"
+      sha256 "536e5a1eb12b6857b869c52a40c9245f4291f7d751b4f62e4ed4d54cb5e6eccc"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f529e552b6e30e8194c39e05c6b4f5c10020affb24a06834497215837d32eb5e"
+      sha256 "ef16144f7a8a69dc647f2ac483510d21bb728c5f798627ecce8d33f18c671e3d"
       url "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v#{version}/shannon-cli_#{version}_linux_amd64.tar.gz"
     end
   end
