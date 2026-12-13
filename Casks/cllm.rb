@@ -6,25 +6,25 @@ cask "cllm" do
     end
   end
 
-  version "0.0.3"
+  version "0.0.4"
 
   on_macos do
     on_arm do
-      sha256 "5d59c2ca8a07b0e6884578742cd8b79cf67f74d09a3b0e7977d5d6127688e0c8"
+      sha256 "4dcdb092724538e1737f8540c3858ec9e477957ec2dd4423a2653895c9336a06"
       url "https://github.com/cloudwalksolutions/llm-server/releases/download/v#{version}/cllm_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8ac7062883481497bbdde042dfdbb73b6ff1326dcd327a6ea0278a60ac3ef63b"
+      sha256 "832c8fb4621cc87bd27135685bf600fc1c625c6310f4d9e2332386a7618acb77"
       url "https://github.com/cloudwalksolutions/llm-server/releases/download/v#{version}/cllm_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "13f3dae92c011ad6fae7cb9eb929f4bfa09e57ce089ce685e229f1439a315e73"
+      sha256 "2f912a94d5a2c5830753ff8de4a9986ab46e14b62b1c921efd8c1b5c3b3b2837"
       url "https://github.com/cloudwalksolutions/llm-server/releases/download/v#{version}/cllm_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ee25c9025951d270845e3c528168d8bfb6cab72075e69fa5639997e7bfda9d1b"
+      sha256 "73757d4631b2bfd5dccc7399b7bd8b9f6ad7c95e5c69f8577f71e1a0cceb63fa"
       url "https://github.com/cloudwalksolutions/llm-server/releases/download/v#{version}/cllm_#{version}_linux_amd64.tar.gz"
     end
   end
